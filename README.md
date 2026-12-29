@@ -1,4 +1,4 @@
-# Simulation & Optimization Notebooks (`SDR-Notebooks/` from `SDR-Scratchpad`)
+# Simulation & Optimization Notebooks (`Notebooks/` from `SDR-Scratchpad`)
 
 RF, power-stage, and mixed-signal design notebooks for the **4.85 V / 1.65 W QRP Class-E HF Transceiver** (`20 m` & `40 m` bands).
 
